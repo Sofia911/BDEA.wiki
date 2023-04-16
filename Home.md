@@ -16,8 +16,16 @@
 | highestRespRate|
 | overallScore| Zahl (von 0 bis 100) zur Einstufung der Schlafqualität. Dabei werden folgende Kategorien in Betracht gezogen: Schlafdauer, durchschnittlicher Stresswert beim Schlafen, gesamter Tiefschlaf, gesamter leichter Schlaf, gesamter REM-Schlaf und Wach/Unruhe.
 | qualityScore| The date the patient was born.
-| highestRespRate|
-| highestRespRate|
+| durationScore|
+| recoveryScore|
+| deepScore|
+| REMScore|
+| lightScore|
+| awakeningsCountScore|
+| awakeTimeScore|
+| combinedAwakeScore|
+| lightScore|
+| lightScore|
 
 
 ### overallScore
